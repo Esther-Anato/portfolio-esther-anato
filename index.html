@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Esther Anato — Développeuse Web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="nav-logo">Esther <span class="nav-last">Anato</span></div>
+    <div class="nav-links">
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="title">Esther Anato <span class="grad">Développeuse web</span> full-stack.</h1>
+      <p class="hero-sub">Passionnée de code. J'aime transformer une idée en application concrète, de la base de données jusqu'à une interface propre et fonctionnelle.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">Voir mes projets →</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-inner"><img src="assets/esther.png" alt="Photo d'Esther Anato"></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 class="h2">Qui je suis</h2>
+    </div>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p>Je suis <strong>étudiante en développement web à l'IFRAN</strong> (Institut Français du Numérique) à Abidjan, orientée back-end. J'aime transformer un cahier des charges en application concrète, de la modélisation de la base de données jusqu'à une interface propre et fonctionnelle.</p>
+        <p>Côté back-end, je travaille principalement avec <strong>Laravel</strong> : authentification, gestion de rôles, sécurité applicative, et modélisation relationnelle. Côté front-end, j'utilise principalement <strong>JavaScript</strong> et Tailwind CSS pour construire des interfaces dynamiques.</p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card"><div class="stat-num" data-count="4">0</div><div class="stat-lbl">PROJETS RÉALISÉS</div></div>
+        <div class="stat-card"><div class="stat-num" data-count="2">0</div><div class="stat-lbl">ANS DE FORMATION</div></div>
+        <div class="stat-card"><div class="stat-num-static">Laravel</div><div class="stat-lbl">BACK-END PRINCIPAL</div></div>
+        <div class="stat-card"><div class="stat-num-static">JavaScript</div><div class="stat-lbl">FRONT-END PRINCIPAL</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 class="h2">Compétences techniques</h2>
+    </div>
+    <div class="tilt-grid reveal" id="tiltGrid"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 class="h2">Projets récents</h2>
+      <p class="section-note">Tous ces projets sont des projets académiques, réalisés dans le cadre de ma formation à l'IFRAN.</p>
+    </div>
+    <div class="carousel-stage reveal" id="stage">
+      <div class="carousel-track" id="track"></div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" id="prevBtn" aria-label="Précédent">‹</button>
+      <button class="carousel-btn" id="nextBtn" aria-label="Suivant">›</button>
+    </div>
+    <div class="carousel-dots" id="dots"></div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="section-head reveal" style="text-align:left;">
+      <h2 class="h2">Travaillons ensemble</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <p style="color:var(--text-muted);max-width:420px;font-size:15px;">Ouverte aux opportunités de stage et d'alternance en développement full-stack. N'hésite pas à me contacter.</p>
+      <div class="contact-links">
+        <a href="mailto:anatoesther64@gmail.com">✉ Email</a>
+        <a href="https://www.linkedin.com/in/esther-anato/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Esther-Anato">GitHub</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Esther Anato. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
