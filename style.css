@@ -111,9 +111,11 @@
   .stat-num-static{font-size:24px;}
   .stat-lbl{font-family:var(--mono);font-size:11px;color:var(--text-muted);margin-top:4px;letter-spacing:.03em;}
 
-  .tilt-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:58px 50px;padding:46px 24px 56px;}
-  @media (max-width:860px){.tilt-grid{grid-template-columns:repeat(3,1fr);}}
-  @media (max-width:520px){.tilt-grid{grid-template-columns:repeat(2,1fr);}}
+  .tilt-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:58px 50px;padding:46px 30px 56px;}
+  @media (max-width:860px){.tilt-grid{grid-template-columns:repeat(3,1fr);gap:58px 34px;padding:46px 52px 56px;}}
+  @media (max-width:520px){.tilt-grid{grid-template-columns:repeat(2,1fr);gap:54px 30px;padding:46px 34px 56px;}}
+  @media (max-width:360px){.tilt-grid{gap:50px 22px;padding:46px 26px 56px;}}
+  
   .tilt-card{
     --tilt-angle:-38deg;
     position:relative;padding:24px 18px;border-radius:20px;
